@@ -1,0 +1,102 @@
+/* Estilos base */
+.navbar {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    padding: 1rem 2rem;
+    background-color: #ffffff;
+    z-index: 1000;
+    transition: background-color 0.3s, box-shadow 0.3s;
+    border-bottom: 1px solid #e0e0e2;
+}
+
+/* Efecto visual cuando se hace scroll */
+.navbar.scrolled {
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.navbar__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar__logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.navbar__toggle {
+    display: none;
+    font-size: 1.5rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.navbar__menu {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+.navbar__menu li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+
+.navbar__menu a {
+    text-decoration: none;
+    color: black
+}
+
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    transition: transform 0.3s ease;
+}
+
+.nav-link:hover {
+    background-color: #f3f4f6;
+    transform: translateY(-5px);
+}
+
+.nav-link.active {
+    background-color: #6366f1;
+    color: #ffff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar__toggle {
+        display: block;
+    }
+
+    .navbar__menu {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 64px;
+        right: 0;
+        background-color: #333;
+        width: 200px;
+        padding: 1rem;
+        border-radius: 4px;
+    }
+
+    .navbar__menu.open {
+        display: flex;
+    }
+
+    .navbar__menu li {
+        margin: 0.5rem 0;
+    }
+}
