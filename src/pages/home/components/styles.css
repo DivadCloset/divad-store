@@ -1,0 +1,33 @@
+.pulse-icon {
+    animation: pulse 4s infinite;
+}
+
+.card-stat {
+  transition: all 0.2s ease-in-out; /* transition-all + duration-normal */
+}
+
+.card-stat:hover {
+  transform: translateY(-5px); /* efecto de levantar */
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    25% {
+        transform: scale(1.2);
+    }
+
+    50% {
+        transform: scale(1);
+    }
+
+    75% {
+        transform: scale(1.2);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}

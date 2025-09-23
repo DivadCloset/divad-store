@@ -4,10 +4,10 @@
     top: 0;
     width: 100%;
     padding: 1rem 2rem;
-    background-color: #ffffff;
+    background-color: var(--color-white);
     z-index: 1000;
     transition: background-color 0.3s, box-shadow 0.3s;
-    border-bottom: 1px solid #e0e0e2;
+    border-bottom: 1px solid var(--color-gray-light-1);
 }
 
 /* Efecto visual cuando se hace scroll */
@@ -48,12 +48,10 @@
     gap: 0.5rem;
 }
 
-
 .navbar__menu a {
     text-decoration: none;
-    color: black
+    color: var(--color-black);
 }
-
 
 .nav-link {
     display: flex;
@@ -65,13 +63,13 @@
 }
 
 .nav-link:hover {
-    background-color: #f3f4f6;
+    background-color: var(--color-gray-light-2);
     transform: translateY(-5px);
 }
 
 .nav-link.active {
-    background-color: #6366f1;
-    color: #ffff;
+    background-color: var(--color-indigo);
+    color: var(--color-white);
 }
 
 /* Responsive */
@@ -86,7 +84,7 @@
         position: absolute;
         top: 64px;
         right: 0;
-        background-color: #333;
+        background-color: var(--color-gray-dark);
         width: 200px;
         padding: 1rem;
         border-radius: 4px;
