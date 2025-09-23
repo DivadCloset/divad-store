@@ -17,3 +17,24 @@ export interface StatsCardProps {
   description?: string;
   showPulseIcon?: boolean;
 }
+
+export interface Host {
+  id: string;
+  name: string;
+  title: string;
+  avatar: string;
+}
+
+export interface LiveEvent {
+  id: number;
+  title: string;
+  description: string;
+  image: string;
+  status: "live" | "upcoming" | "ended";
+  startTime: Date;
+  duration: number;
+  productCount: number;
+  rating: number;
+  category: string;
+  host: Host;
+}
