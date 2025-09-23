@@ -3,11 +3,32 @@
 }
 
 .card-stat {
-  transition: all 0.2s ease-in-out; /* transition-all + duration-normal */
+    transition: all 0.2s ease-in-out;
+    /* transition-all + duration-normal */
 }
 
 .card-stat:hover {
-  transform: translateY(-5px); /* efecto de levantar */
+    transform: translateY(-5px);
+    /* efecto de levantar */
+}
+
+
+.live-event-card {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s cubic-bezier(0.4, 0.0, 0.2, 1);
+}
+
+.live-event-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.live-event-card:hover .card-image {
+    transform: scale(1.02);
+}
+
+.card-image {
+    transition: transform 0.4s ease;
 }
 
 @keyframes pulse {

@@ -1,1 +1,1 @@
-export { default as EventDashboard } from "./home/EventDashboard"
+export { default as EventDashboard } from "./home/components/EventDashboard"

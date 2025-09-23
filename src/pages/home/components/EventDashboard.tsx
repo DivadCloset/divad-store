@@ -1,6 +1,6 @@
-import type { StatCard } from "../../types";
-import StatsCard from "./components/StatsCard";
-import { HiOutlineShoppingCart, HiOutlineUserGroup } from "react-icons/hi";
+import type { StatCard } from "../../../types";
+import StatsCard from "./StatsCard";
+import { HiOutlineUserGroup } from "react-icons/hi";
 import { HiOutlineSignal } from "react-icons/hi2";
 import { BsBox2 } from "react-icons/bs";
 import { MdOutlineCalendarToday } from "react-icons/md";
